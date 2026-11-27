@@ -29,6 +29,7 @@ user-select: none;
    -text-time {
      margin: 0;
    }
+   
    #div-button {
        display: flex;
        align-items: center;
@@ -39,5 +40,5 @@ user-select: none;
        font-family: «Consolas‘;
 }
 .button {
-cursor: pointer;
+  cursor: pointer;
 }
